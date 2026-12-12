@@ -25,7 +25,6 @@ jobs:
           java-version: '17'
 
       - name: Install dependencies and Capacitor
-      npm install --legacy-peer-deps
         run: |
           npm install
           npm install @capacitor/core @capacitor/cli @capacitor/android @capacitor/local-notifications
