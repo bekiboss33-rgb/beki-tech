@@ -1,0 +1,6 @@
+{
+  "name": "RingNote",
+  "description": "Smart text and voice call reminder app with persistent IndexedDB audio storage and full-screen incoming call alerts.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
